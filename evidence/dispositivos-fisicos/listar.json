@@ -1,0 +1,56 @@
+{
+  "id": "subject-dispositivos-fisicos.listar",
+  "ruta": "GET /physical-device",
+  "esperado": "HTTP 200 con la fila `ref: \"seed-dispositivos-fisicos\"`",
+  "muta": "no",
+  "via": "núcleo /api/m (sesión interna semilla)",
+  "status": 200,
+  "ms": 10,
+  "body": {
+    "data": [
+      {
+        "id": "physical_873bd18199d94c00",
+        "name": "Dispositivos físicos (ejemplo)",
+        "description": "Registro semilla de la app. Sustituye al migrar desde Mongo.",
+        "is_active": true,
+        "state": null,
+        "ref": "seed-dispositivos-fisicos",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": null,
+        "created_at": "2026-12-06T19:15:42.152Z",
+        "updated_at": "2026-12-06T19:15:42.152Z",
+        "hostname": null,
+        "model": null,
+        "serial": null,
+        "os_platform": null,
+        "last_user_name": null,
+        "last_seen": null,
+        "install_uuid": null,
+        "machine_uuid": null,
+        "manufacturer": null,
+        "os_distro": null,
+        "os_release": null,
+        "os_arch": null,
+        "cpu_brand": null,
+        "cpu_cores": null,
+        "memory_total_bytes": null,
+        "gpu_primary": null,
+        "primary_mac": null,
+        "primary_ip4": null,
+        "device_kind": null,
+        "app_version": null,
+        "last_user_id": null,
+        "feature_map_test": false
+      }
+    ],
+    "total_elementos": 1,
+    "message": "Ruta encontrada",
+    "fv_denied": [
+      "custom_data",
+      "payload"
+    ]
+  },
+  "sin_sesion_status": 401
+}
