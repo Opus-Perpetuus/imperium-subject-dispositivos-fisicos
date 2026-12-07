@@ -1,0 +1,9 @@
+{
+  "feature": "dispositivos-fisicos",
+  "action": "Launch con bun run local del commit 3992a75 contra el núcleo del stack de pruebas (127.0.0.1:3191) en :3208; Doctor (GET /health y /manifest de la app); Drive de las filas de solo lectura del mapa de features/dispositivos-fisicos.md; Cleanup con SIGTERM a dev-local",
+  "result": "Doctor pasa (health ok/ready, technicalId subject-dispositivos-fisicos). subject-dispositivos-fisicos.listar GET /physical-device vía núcleo /api/m (sesión interna semilla): HTTP 200 (sin sesión HTTP 401). Pasa.",
+  "artifacts": [
+    "evidence/dispositivos-fisicos/doctor.json",
+    "evidence/dispositivos-fisicos/listar.json"
+  ]
+}
